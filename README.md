@@ -1,6 +1,6 @@
 # SignalRAG — Hallucination Detection in RAG Using Externally Observable Signals
 
-A lightweight black-box hallucination detection framework for Retrieval-Augmented Generation (RAG) systems. SignalRAG extracts 17 externally observable signals from the retrieval, generation, and alignment stages of a RAG pipeline and trains supervised classifiers to predict whether a generated answer is hallucinated — without requiring access to internal model states, weights, or logits.
+A lightweight black-box hallucination detection framework for Retrieval-Augmented Generation (RAG) systems. SignalRAG extracts 17 externally observable signals from the retrieval, generation, and alignment stages of a RAG pipeline and trains supervised classifiers to predict whether a generated answer is hallucinated — without requiring access to model weights, internal activations, or full logit distributions.
 
 ## Results
 
